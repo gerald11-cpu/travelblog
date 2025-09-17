@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Traval Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <style>
+    .contact-card:hover {
+      transform: translateY(-5px);
+    }
+    .contact-card {
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex justify-between items-center">
+        <a href="index.html" class="flex items-center space-x-2">
+          <i data-feather="compass" class="text-blue-600"></i>
+          <span class="text-xl font-bold text-gray-800">Traval Blog</span>
+        </a>
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-600 hover:text-blue-600 transition-all">Home</a>
+          <a href="blog.html" class="text-gray-600 hover:text-blue-600 transition-all">Blog</a>
+          <a href="destinations.html" class="text-gray-600 hover:text-blue-600 transition-all">Destinations</a>
+          <a href="about.html" class="text-gray-600 hover:text-blue-600 transition-all">About</a>
+          <a href="contact.html" class="text-blue-600 font-medium">Contact</a>
+        </div>
+        <button class="md:hidden focus:outline-none" id="menu-toggle">
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+      <!-- Mobile menu -->
+      <div class="md:hidden hidden mt-4" id="mobile-menu">
+        <a href="index.html" class="block py-2 text-gray-600">Home</a>
+        <a href="blog.html" class="block py-2 text-gray-600">Blog</a>
+        <a href="destinations.html" class="block py-2 text-gray-600">Destinations</a>
+        <a href="about.html" class="block py-2 text-gray-600">About</a>
+        <a href="contact.html" class="block py-2 text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Header -->
+  <section class="bg-blue-600 text-white py-16">
+    <div class="container mx-auto px-6 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-up">Get in Touch</h1>
+      <p class="text-xl max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+        We’d love to hear from you! Reach out with your travel stories, inquiries, or feedback.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-12 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Contact Form -->
+        <div class="bg-white rounded-lg shadow-md p-8 contact-card" data-aos="fade-up">
+          <h2 class="text-2xl font-bold mb-6 text-gray-800">Send Us a Message</h2>
+          <form class="space-y-4">
+            <input type="text" placeholder="Your Name" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <input type="email" placeholder="Your Email" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <input type="text" placeholder="Subject" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <textarea rows="6" placeholder="Your Message" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+            <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-all">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="bg-white rounded-lg shadow-md p-8 contact-card" data-aos="fade-up" data-aos-delay="100">
+          <h2 class="text-2xl font-bold mb-6 text-gray-800">Contact Information</h2>
+          <p class="flex items-center mb-4"><i data-feather="map-pin" class="mr-3 text-blue-600"></i>123 Explorer Street, Wanderlust City</p>
+          <p class="flex items-center mb-4"><i data-feather="mail" class="mr-3 text-blue-600"></i>contact@TravalBlog.com</p>
+          <p class="flex items-center mb-6"><i data-feather="phone" class="mr-3 text-blue-600"></i>+91 98765 43210</p>
+          <h3 class="text-xl font-semibold mb-4">Follow Us</h3>
+          <div class="flex space-x-4">
+            <a href="#" class="text-blue-600 hover:text-blue-800"><i data-feather="facebook"></i></a>
+            <a href="#" class="text-blue-600 hover:text-blue-800"><i data-feather="instagram"></i></a>
+            <a href="#" class="text-blue-600 hover:text-blue-800"><i data-feather="twitter"></i></a>
+            <a href="#" class="text-blue-600 hover:text-blue-800"><i data-feather="youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white shadow-inner py-6 mt-12">
+    <div class="container mx-auto px-6 text-center text-gray-600">
+      <p>&copy;  All Rights Reserved.</p>
+      <div class="flex justify-center space-x-4 mt-3">
+        <a href="#" class="hover:text-blue-600"><i data-feather="facebook"></i></a>
+        <a href="#" class="hover:text-blue-600"><i data-feather="instagram"></i></a>
+        <a href="#" class="hover:text-blue-600"><i data-feather="twitter"></i></a>
+        <a href="#" class="hover:text-blue-600"><i data-feather="youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    feather.replace();
+    AOS.init();
+    document.getElementById('menu-toggle').addEventListener('click', function () {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

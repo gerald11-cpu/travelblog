@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | Wanderlust Chronicles</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <style>
+    .destination-card:hover .destination-image {
+      transform: scale(1.05);
+    }
+    .destination-image {
+      transition: transform 0.5s ease;
+    }
+    .active-region {
+      background-color: #2563eb;
+      color: white;
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <i data-feather="compass" class="text-blue-600"></i>
+                    <span class="text-xl font-bold text-gray-800">Travel Blog</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-blue-600 font-medium">Home</a>
+                    <a href="blog.html" class="text-gray-600 hover:text-blue-600 transition-all">Blog</a>
+                    <a href="destinations.html" class="text-gray-600 hover:text-blue-600 transition-all">Destinations</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-600 transition-all">About</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-600 transition-all">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="index.html" class="block py-2 text-blue-600">Home</a>
+                <a href="blog.html" class="block py-2 text-gray-600">Blog</a>
+                <a href="destinations.html" class="block py-2 text-gray-600">Destinations</a>
+                <a href="about.html" class="block py-2 text-gray-600">About</a>
+                <a href="contact.html" class="block py-2 text-gray-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Destinations Header -->
+  <section class="bg-blue-600 text-white py-16">
+    <div class="container mx-auto px-6 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-up">Explore Our Destinations</h1>
+      <p class="text-xl max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Discover travel guides, tips, and stories from around the world</p>
+    </div>
+  </section>
+
+  <!-- Search and Filter -->
+  <section class="py-8 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="relative mb-8" data-aos="fade-up">
+          <input type="text" placeholder="Search destinations..." class="w-full py-3 px-4 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <button class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-blue-600 text-white p-2 rounded-full hover:bg-blue-700 transition-all">
+            <i data-feather="search"></i>
+          </button>
+        </div>
+        <div class="flex flex-wrap justify-center gap-2 mb-8" data-aos="fade-up">
+          <button class="px-4 py-2 rounded-full bg-blue-600 text-white transition-all active-region">All</button>
+          <button class="px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300 transition-all">Asia</button>
+          <button class="px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300 transition-all">Europe</button>
+          <button class="px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300 transition-all">Americas</button>
+          <button class="px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300 transition-all">Africa</button>
+          <button class="px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300 transition-all">Oceania</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations Grid -->
+  <section class="py-12 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Popular Destinations</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Italy -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-md destination-card" data-aos="fade-up">
+          <div class="overflow-hidden h-64">
+            <img src="http://static.photos/travel/640x360/10" alt="Italy" class="w-full h-full object-cover destination-image">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Italy</h3>
+            <p class="text-gray-600 mb-4">From the canals of Venice to the ruins of Rome, Italy offers endless cultural treasures.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">Cultural</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">Food</span>
+              <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm">History</span>
+            </div>
+            <div class="border-t pt-4">
+              <h4 class="font-semibold text-gray-700 mb-2">Recent Blog Posts:</h4>
+              <ul class="list-disc list-inside text-gray-600 space-y-1">
+                <li><a href="blog-italy-venice.html" class="text-blue-600 hover:underline">A Weekend in Venice</a></li>
+                <li><a href="blog-italy-rome.html" class="text-blue-600 hover:underline">Exploring Ancient Rome</a></li>
+                <li><a href="blog-italy-food.html" class="text-blue-600 hover:underline">10 Italian Foods You Must Try</a></li>
+              </ul>
+            </div>
+            <a href="destination-italy.html" class="inline-block mt-4 text-blue-600 font-medium hover:text-blue-800 transition-all">View All Italy Blogs →</a>
+          </div>
+        </div>
+
+        <!-- Japan -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-md destination-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="overflow-hidden h-64">
+            <img src="http://static.photos/travel/640x360/11" alt="Japan" class="w-full h-full object-cover destination-image">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Japan</h3>
+            <p class="text-gray-600 mb-4">A fascinating blend of ancient traditions and cutting-edge modernity.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">Cultural</span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Cities</span>
+              <span class="bg-pink-100 text-pink-600 px-3 py-1 rounded-full text-sm">Nature</span>
+            </div>
+            <div class="border-t pt-4">
+              <h4 class="font-semibold text-gray-700 mb-2">Recent Blog Posts:</h4>
+              <ul class="list-disc list-inside text-gray-600 space-y-1">
+                <li><a href="blog-japan-tokyo.html" class="text-blue-600 hover:underline">Tokyo Travel Guide</a></li>
+                <li><a href="blog-japan-kyoto.html" class="text-blue-600 hover:underline">Temples of Kyoto</a></li>
+                <li><a href="blog-japan-food.html" class="text-blue-600 hover:underline">Japanese Street Food Adventures</a></li>
+              </ul>
+            </div>
+            <a href="destination-japan.html" class="inline-block mt-4 text-blue-600 font-medium hover:text-blue-800 transition-all">View All Japan Blogs →</a>
+          </div>
+        </div>
+
+        <!-- Peru -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-md destination-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="overflow-hidden h-64">
+            <img src="http://static.photos/travel/640x360/12" alt="Peru" class="w-full h-full object-cover destination-image">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Peru</h3>
+            <p class="text-gray-600 mb-4">Home to Machu Picchu, the Amazon rainforest, and incredible culinary traditions.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm">Adventure</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">History</span>
+              <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm">Food</span>
+            </div>
+            <div class="border-t pt-4">
+              <h4 class="font-semibold text-gray-700 mb-2">Recent Blog Posts:</h4>
+              <ul class="list-disc list-inside text-gray-600 space-y-1">
+                <li><a href="blog-peru-machu-picchu.html" class="text-blue-600 hover:underline">Hiking Machu Picchu</a></li>
+                <li><a href="blog-peru-amazon.html" class="text-blue-600 hover:underline">Exploring the Amazon</a></li>
+                <li><a href="blog-peru-food.html" class="text-blue-600 hover:underline">Peruvian Cuisine Guide</a></li>
+              </ul>
+            </div>
+            <a href="destination-peru.html" class="inline-block mt-4 text-blue-600 font-medium hover:text-blue-800 transition-all">View All Peru Blogs →</a>
+          </div>
+        </div>
+
+        <!-- Thailand -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-md destination-card" data-aos="fade-up">
+          <div class="overflow-hidden h-64">
+            <img src="http://static.photos/travel/640x360/13" alt="Thailand" class="w-full h-full object-cover destination-image">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Thailand</h3>
+            <p class="text-gray-600 mb-4">Golden temples, tropical beaches, and some of the world's best street food.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">Beaches</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">Food</span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Culture</span>
+            </div>
+            <div class="border-t pt-4">
+              <h4 class="font-semibold text-gray-700 mb-2">Recent Blog Posts:</h4>
+              <ul class="list-disc list-inside text-gray-600 space-y-1">
+                <li><a href="blog-thailand-bangkok.html" class="text-blue-600 hover:underline">Bangkok Night Markets</a></li>
+                <li><a href="blog-thailand-phuket.html" class="text-blue-600 hover:underline">Beaches of Phuket</a></li>
+                <li><a href="blog-thailand-food.html" class="text-blue-600 hover:underline">Thailand Street Food Tour</a></li>
+              </ul>
+            </div>
+            <a href="destination-thailand.html" class="inline-block mt-4 text-blue-600 font-medium hover:text-blue-800 transition-all">View All Thailand Blogs →</a>
+          </div>
+        </div>
+
+        <!-- Iceland -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-md destination-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="overflow-hidden h-64">
+            <img src="http://static.photos/travel/640x360/14" alt="Iceland" class="w-full h-full object-cover destination-image">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Iceland</h3>
+            <p class="text-gray-600 mb-4">Land of fire and ice with glaciers, volcanoes, and the magical Northern Lights.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">Nature</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">Adventure</span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Photography</span>
+            </div>
+            <div class="border-t pt-4">
+              <h4 class="font-semibold text-gray-700 mb-2">Recent Blog Posts:</h4>
+              <ul class="list-disc list-inside text-gray-600 space-y-1">
+                <li><a href="blog-iceland-northernlights.html" class="text-blue-600 hover:underline">Chasing the Northern Lights</a></li>
+                <li><a href="blog-iceland-glaciers.html" class="text-blue-600 hover:underline">Hiking Iceland’s Glaciers</a></li>
+                <li><a href="blog-iceland-geysers.html" class="text-blue-600 hover:underline">The Golden Circle Geysers</a></li>
+              </ul>
+            </div>
+            <a href="destination-iceland.html" class="inline-block mt-4 text-blue-600 font-medium hover:text-blue-800 transition-all">View All Iceland Blogs →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script>
+    AOS.init();
+    feather.replace();
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
